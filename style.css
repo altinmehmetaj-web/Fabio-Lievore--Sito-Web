@@ -1448,3 +1448,9 @@ a {
     width: 100%;
   }
 }
+.site-logo {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
