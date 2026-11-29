@@ -1,0 +1,340 @@
+
+/* =====================================
+   DIVENTA PARTNER - STILE DEDICATO
+   ===================================== */
+
+.partner-page {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  background: #f4f2ec;
+  color: #152333;
+}
+
+.partner-page *,
+.partner-page *::before,
+.partner-page *::after {
+  box-sizing: border-box;
+}
+
+.partner-page section {
+  width: 100%;
+  max-width: 100%;
+  padding-left: 8%;
+  padding-right: 8%;
+}
+
+.partner-page p {
+  max-width: 100%;
+  font-size: 15px;
+  line-height: 1.85;
+  overflow-wrap: break-word;
+}
+
+.partner-hero {
+  background: #101c2b;
+  color: #fff;
+  padding-top: 100px;
+  padding-bottom: 75px;
+}
+
+.partner-hero h1 {
+  max-width: 1050px;
+  font-size: clamp(40px, 6vw, 78px);
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+  margin: 30px 0;
+}
+
+.partner-hero h1 em {
+  color: #c9e17b;
+  font-style: normal;
+}
+
+.partner-lead {
+  max-width: 750px;
+  color: #c4cbd3;
+  line-height: 1.9;
+}
+
+.partner-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 1px solid #ffffff30;
+}
+
+.partner-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.partner-stats strong {
+  color: #c9e17b;
+  font-size: clamp(25px, 3vw, 40px);
+  font-family: Manrope, sans-serif;
+}
+
+.partner-stats span {
+  color: #b8c3cd;
+  font-size: 12px;
+}
+
+.partner-section,
+.partner-process,
+.partner-report {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.partner-heading {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 8%;
+  align-items: end;
+  margin: 35px 0 50px;
+}
+
+.partner-heading h2,
+.partner-process h2,
+.partner-report h2,
+.partner-contact h2 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.partner-heading h2 span,
+.partner-process h2 span,
+.partner-report h2 span {
+  color: #84919b;
+}
+
+.partner-heading p,
+.partner-process-intro,
+.partner-report > p:not(.section-kicker) {
+  color: #65727e;
+  max-width: 650px;
+}
+
+.partner-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.partner-benefits article {
+  background: #fff;
+  border: 1px solid #e0e2dc;
+  padding: 30px;
+  min-height: 220px;
+}
+
+.partner-benefits article > b {
+  color: #91a64f;
+  font-size: 11px;
+}
+
+.partner-benefits h3 {
+  font-size: 22px;
+  margin: 22px 0 12px;
+}
+
+.partner-benefits p {
+  color: #687581;
+  font-size: 13px;
+}
+
+.partner-process {
+  background: #e8e9e3;
+}
+
+.partner-process h2,
+.partner-report h2 {
+  margin: 30px 0 22px;
+}
+
+.partner-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.partner-steps div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid #aeb6b6;
+  padding-top: 20px;
+}
+
+.partner-steps b {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+
+.partner-steps span {
+  color: #697580;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* REPORT */
+
+.partner-report {
+  background: #f4f2ec;
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.report-actions .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 18px 22px;
+  background: #101c2b;
+  color: #fff;
+  border: 1px solid #101c2b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.report-actions .button:hover {
+  background: #263d56;
+}
+
+.report-actions .report-download {
+  background: #18283a;
+  color: #fff;
+  border-color: #18283a;
+}
+
+.report-viewer {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #d5d9d8;
+}
+
+.report-viewer iframe {
+  display: block;
+  width: 100%;
+  height: 750px;
+  border: 0;
+}
+
+/* CONTATTI */
+
+.partner-contact {
+  background: #101c2b;
+  color: #fff;
+  padding-top: 85px;
+  padding-bottom: 85px;
+}
+
+.partner-contact h2 span {
+  color: #c9e17b;
+}
+
+.partner-contact > p:not(.section-kicker) {
+  color: #b7c2cc;
+  max-width: 650px;
+}
+
+.partner-contact .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 18px;
+  padding: 18px 22px;
+  background: #c9e17b;
+  color: #101c2b;
+  font-weight: 700;
+}
+
+.partner-disclaimer {
+  margin-top: 45px;
+  font-size: 11px !important;
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+  .partner-page section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .partner-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .partner-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .partner-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* SMARTPHONE */
+
+@media (max-width: 520px) {
+  .partner-page section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .partner-hero h1 {
+    font-size: clamp(36px, 10vw, 52px);
+  }
+
+  .partner-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 25px;
+  }
+
+  .partner-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-benefits article {
+    min-height: 0;
+    padding: 25px;
+  }
+
+  .partner-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .report-actions {
+    flex-direction: column;
+  }
+
+  .report-actions .button {
+    width: 100%;
+  }
+
+  .report-viewer iframe {
+    height: 480px;
+  }
+
+  .partner-contact .button {
+    width: 100%;
+  }
+}
