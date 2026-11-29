@@ -300,44 +300,66 @@
     LinkedIn ↗
   </a>
 </div>
+<form
+  class="contact-form"
+  id="contactForm"
+  action="https://formspree.io/f/mwlojgva"
+  method="POST"
+>
+  <div class="form-row">
+    <label>
+      Nome
+      <input
+        name="name"
+        required
+        autocomplete="name"
+        placeholder="Il tuo nome"
+      >
+    </label>
 
-    <form class="contact-form" id="contactForm">
-      <div class="form-row">
-        <label>
-          Nome
-          <input name="name" required autocomplete="name" placeholder="Il tuo nome">
-        </label>
-
-        <label>
-          Email
-          <input type="email" name="email" required autocomplete="email" placeholder="nome@email.it">
-        </label>
-      </div>
-
-      <label>
-        Messaggio
-        <textarea name="message" rows="4" required placeholder="Come posso aiutarti?"></textarea>
-      </label>
-
-      <label class="consent">
-        <input type="checkbox" required>
-        Ho letto la <a href="privacy.html">Privacy Policy</a>
-        e autorizzo il trattamento dei dati per ricevere risposta.
-      </label>
-
-      <button class="button button-dark" type="submit">
-        Prepara email <span>↗</span>
-      </button>
-
-      <p class="form-note">
-        Il modulo apre il tuo programma email con il messaggio
-        precompilato. Non invia dati a un server.
-      </p>
-    </form>
-
+    <label>
+      Email
+      <input
+        type="email"
+        name="email"
+        required
+        autocomplete="email"
+        placeholder="nome@email.it"
+      >
+    </label>
   </div>
-</section>
 
+  <label>
+    Messaggio
+    <textarea
+      name="message"
+      rows="4"
+      required
+      placeholder="Come posso aiutarti?"
+    ></textarea>
+  </label>
+
+  <label class="consent">
+    <input
+      type="checkbox"
+      name="consenso_privacy"
+      value="Accettato"
+      required
+    >
+    Ho letto la <a href="privacy.html">Privacy Policy</a>
+    e autorizzo il trattamento dei dati per ricevere risposta.
+  </label>
+
+  <button class="button button-dark" type="submit">
+    Invia messaggio <span>↗</span>
+  </button>
+
+  <p class="form-note">
+    Il tuo messaggio sarà inviato direttamente tramite il modulo.
+    Non è necessario aprire il programma email.
+  </p>
+</form>
+</section>
 </main>
 
 <footer class="footer">
