@@ -338,3 +338,9 @@
     width: 100%;
   }
 }
+.brand-footer .brand-logo {
+  width: 85px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
