@@ -35,41 +35,19 @@ if (menuToggle && nav) {
   });
 }
 
-
 /* =====================================
    CONTACT FORM
-   Opens the visitor's email application
+   Sends the form directly to Formspree
 ===================================== */
 
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
   contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const formData = new FormData(contactForm);
-
-    const name = formData.get("name");
-    const email = formData.get("email");
-    const message = formData.get("message");
-
-    const subject = encodeURIComponent(
-      "Richiesta di contatto dal sito Fabio Lievore"
-    );
-
-    const body = encodeURIComponent(
-      `Nome: ${name}\n` +
-      `Email: ${email}\n\n` +
-      `Messaggio:\n${message}`
-    );
-
-    const mailtoLink =
-      `mailto:info@flvenetaenergy.it?subject=${subject}&body=${body}`;
-
-    window.location.href = mailtoLink;
+    // Formspree gestisce l'invio tramite il form HTML
+    // Non bloccare l'invio e non aprire mailto
   });
 }
-
 
 /* =====================================
    COOKIE CONSENT
